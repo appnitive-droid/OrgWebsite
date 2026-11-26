@@ -1,0 +1,9 @@
+.noorone-policy-notice{padding:112px 0 24px;border-bottom:1px solid var(--line-bright);background:var(--bg-soft)}
+.noorone-policy-notice h2{margin:0 0 8px;font-size:1.125rem}
+.noorone-policy-notice p{max-width:760px;margin:0;color:var(--muted);font-size:1rem;line-height:1.7}
+.noorone-privacy .privacy-hero{padding-top:64px}
+.noorone-privacy .policy-content p,.noorone-privacy .policy-list li{font-size:1rem}
+.noorone-privacy .privacy-back-link,.noorone-privacy .policy-toc h2,.noorone-privacy .policy-toc a,.noorone-privacy .policy-dates dt,.noorone-privacy .policy-dates dd,.noorone-privacy .policy-contact{font-size:.875rem}
+.noorone-privacy .policy-contact{overflow-wrap:anywhere;max-width:100%}
+.noorone-privacy .policy-toc a{grid-template-columns:20px minmax(0,1fr)}
+@media(max-width:620px){.noorone-policy-notice{padding-top:96px}.noorone-privacy .privacy-hero{padding-top:40px}.noorone-privacy .privacy-hero h1{font-size:clamp(2.25rem,10vw,3.25rem);overflow-wrap:anywhere}.noorone-privacy .policy-dates{gap:20px}}
