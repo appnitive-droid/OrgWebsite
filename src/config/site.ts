@@ -7,7 +7,7 @@ export const siteConfig = {
   shortName: "Appnitive",
   tagline: "We build digital products that move businesses forward.",
   companyDescription: "Appnitive Technologies designs and develops high-performance applications, websites, software platforms, AI-powered tools, and digital experiences for businesses ready to grow.",
-  siteUrl: "https://appnitive-technologies.vickyneji.chatgpt.site",
+  siteUrl: "https://org-website-d34v.vercel.app",
   location: "India",
   businessEmail: "technologiesappnitive@gmail.com",
   supportEmail: "technologiesappnitive@gmail.com",

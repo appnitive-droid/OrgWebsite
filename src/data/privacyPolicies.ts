@@ -768,6 +768,126 @@ export const privacyPolicies = [
       "We will post changes to this policy on this page and update the date above. We may also provide an in-app notice when a change materially affects how we handle your information.",
     contactEmail: siteConfig.privacyEmail,
   },
+  {
+    slug: "noscroll",
+    appName: "Noscroll - Block Reels and Shorts",
+    summary:
+      "How Noscroll handles accessibility access, app usage, blocking history, notifications, and Pro subscription checks.",
+    developerName: siteConfig.companyName,
+    effectiveDate: "December 4, 2026",
+    lastUpdated: "December 4, 2026",
+    introduction:
+      "This Privacy Policy explains how Appnitive Technologies handles information in the Noscroll - Block Reels and Shorts Android app (com.appnitive.reelblocker). Noscroll blocks short-form video feeds such as YouTube Shorts, Instagram Reels, Facebook Reels, and Snapchat Spotlight, and can restrict the TikTok app. You can keep using the rest of each app. Screen detection and blocking happen on your device. The app has no account sign-in. It goes online only to check a Pro subscription through Google Play and our verification service.",
+    dataCollected: [
+      {
+        title: "Screen information from selected apps",
+        description:
+          "When protection is on, the Accessibility service reads the active window of the social apps you select. It checks view identifiers, layout, and fixed player control labels to recognize Shorts, Reels, and Spotlight players. For TikTok it checks only whether the app is in the foreground. The app does not save player labels, messages, or credentials, and it does not upload screen content.",
+      },
+      {
+        title: "Blocking history",
+        description:
+          "Each time a feature is blocked, the app saves the app's package name, the blocked feature, the matching rule, the type of intervention, and the time. This history powers Insights totals, trends, and streaks.",
+      },
+      {
+        title: "App usage information",
+        description:
+          "If you grant Usage Access, the app reads Android usage events: when selected apps move to and from the foreground, and when the screen locks or wakes. It uses these timestamps to show screen time for selected apps and to apply daily limits. Usage events and calculated totals are processed in memory on your device.",
+      },
+      {
+        title: "Settings, rules, and schedules",
+        description:
+          "The app saves your selected apps, consent choices, daily limits, blocking schedules, focus sessions, and preferences such as theme, alerts, and the daily summary.",
+      },
+      {
+        title: "Subscription information",
+        description:
+          "If you buy or restore Noscroll Pro, Google Play Billing processes the purchase. To verify it, the app sends your purchase token, a random identifier created for your installation, a request ID, and a Google Play Integrity token to our verification service. The integrity token lets the service confirm that the request comes from a genuine copy of the app installed from Google Play. The app keeps a time-limited record of the last successful check, which includes the verified status and SHA-256 digests of purchase tokens, so Pro keeps working briefly offline. Users without a purchase do not contact the verification service except when they open the purchase or restore flow.",
+      },
+    ],
+    permissions: [
+      {
+        title: "Accessibility service",
+        description:
+          "Used to recognize eligible short-form video players in the apps you select and cover them with a blocking screen. When you tap Go Back, the service sends Android's Back action, or returns you to the Home screen for a whole-app restriction such as TikTok. The app shows a disclosure and asks for your consent before you turn it on. You can decline and keep using the app without protection.",
+      },
+      {
+        title: "Usage access",
+        description:
+          "Optional. Used to show screen time for selected apps and to apply daily limits. Blocking still works without it.",
+      },
+      {
+        title: "Notifications",
+        description:
+          "Used only if you turn on protection alerts or the daily summary. Alerts tell you when blocking has stopped, for example because the Accessibility service was turned off.",
+      },
+      {
+        title: "Run at startup",
+        description:
+          "Keeps the protection check and the daily summary scheduled after your device restarts.",
+      },
+      {
+        title: "Internet and network status",
+        description:
+          "Used for Google Play Billing and Pro subscription verification. Screen content and blocking history are not sent online.",
+      },
+      {
+        title: "Visibility of supported apps",
+        description:
+          "The app checks whether supported apps, such as YouTube, Instagram, Facebook, Snapchat, and TikTok, are installed so you can select them. It does not read a full list of the apps on your device.",
+      },
+    ],
+    dataUsage: [
+      "Recognize and block Shorts, Reels, Spotlight, and other restricted features in the apps you select.",
+      "Apply your schedules, focus sessions, daily limits, and strict-mode settings.",
+      "Show Insights such as blocked attempts, trends, streaks, and screen time for selected apps.",
+      "Send protection alerts and a daily summary when you turn them on.",
+      "Process Pro purchases, verify subscription status, and prevent misuse of subscriptions.",
+    ],
+    thirdPartyServices: [
+      {
+        name: "Google Play Billing",
+        purpose:
+          "Process Noscroll Pro subscription purchases, renewals, and cancellations.",
+        privacyPolicyUrl: "https://policies.google.com/privacy",
+      },
+      {
+        name: "Google Play Integrity API",
+        purpose:
+          "Confirm that subscription verification requests come from a genuine copy of the app installed from Google Play on a genuine Android device.",
+        privacyPolicyUrl: "https://policies.google.com/privacy",
+      },
+    ],
+    dataSharing: [
+      "Screen information, blocking history, app usage, schedules, and settings stay on your device. They are not sent to Appnitive Technologies or shared with other services.",
+      "Purchase tokens, the installation identifier, and Play Integrity tokens are sent only to our verification service and Google to check your subscription.",
+      "The app does not display advertisements and does not include analytics or advertising SDKs.",
+      "We do not sell personal information. We may disclose information when required by law or to protect the rights, safety, or security of users and the service.",
+    ],
+    dataRetention: [
+      "Blocking history is kept on your device for 30 days, after which older records are deleted automatically. You can delete it at any time with Settings > Clear blocking history.",
+      "Settings, selected apps, schedules, and limits stay on your device until you change them, clear the app's storage, or uninstall the app. Android backup is turned off for this app, so this data is not copied to your Google account backup.",
+      "The verification service keeps only the subscription records it needs to verify purchases, handle renewals, refunds, and expiry, and prevent replayed requests. We keep these records only as long as needed for those purposes and to meet legal obligations.",
+    ],
+    security: [
+      "Screen detection and blocking decisions run on your device. Local data is protected by Android app storage isolation.",
+      "Subscription verification uses HTTPS and Play Integrity checks. Raw purchase tokens are held in memory on the device, and only their digests are stored.",
+      "No method of electronic storage or transmission is completely secure, so absolute security cannot be guaranteed.",
+    ],
+    childrenPrivacy:
+      "Noscroll is not directed to children under 13. If you are a parent or guardian and believe a child has provided information through the app, contact us using the email below so we can review the situation.",
+    userRights: [
+      "Turn the Accessibility service on or off in Android Accessibility settings at any time.",
+      "Grant or revoke Usage Access and notification permission in Android settings.",
+      "Choose which apps are protected, pause protection, and edit or delete schedules and limits in the app.",
+      "Delete blocking history with Settings > Clear blocking history, or remove all local data by clearing app storage or uninstalling the app.",
+      "Manage or cancel your Pro subscription in Google Play subscriptions.",
+      "Contact us with questions or requests concerning this policy.",
+    ],
+    policyChanges:
+      "We will post changes to this policy on this page and update the date above. We may also show an in-app notice when a change materially affects how we handle your information.",
+    contactEmail: siteConfig.privacyEmail,
+  },
 ] as const satisfies readonly PrivacyPolicyConfig[];
 
 export function isValidPrivacyPolicy(
