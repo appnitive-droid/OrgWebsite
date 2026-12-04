@@ -888,6 +888,95 @@ export const privacyPolicies = [
       "We will post changes to this policy on this page and update the date above. We may also show an in-app notice when a change materially affects how we handle your information.",
     contactEmail: siteConfig.privacyEmail,
   },
+  {
+    slug: "live-mic-to-bluetooth-speaker",
+    appName: "Live Mic to Bluetooth Speaker",
+    summary:
+      "How Live Mic to Bluetooth Speaker handles microphone audio, recordings, songs and lyrics you pick, and on-device settings.",
+    developerName: siteConfig.companyName,
+    effectiveDate: "December 4, 2026",
+    lastUpdated: "December 4, 2026",
+    introduction:
+      "This Privacy Policy explains how Appnitive Technologies handles information in the Live Mic to Bluetooth Speaker Android app (com.appnitive.mictobtspeaker). The app turns your phone into a live microphone that plays through a Bluetooth, wired, or USB speaker, with voice effects, karaoke, and recordings. Everything happens on your phone. The app has no account, does not use the internet, and does not collect or share your data.",
+    dataCollected: [
+      {
+        title: "Microphone audio",
+        description:
+          "When you go live, the app processes your microphone audio in real time on your phone and plays it through the speaker or headphones you choose. Audio is never uploaded, streamed over the internet, or sent to us or anyone else.",
+      },
+      {
+        title: "Recordings",
+        description:
+          "Recordings and karaoke takes you make are saved in the app's private storage on your phone. They leave the app only when you choose to share them or save them to your device's Music folder.",
+      },
+      {
+        title: "Songs and lyrics you pick",
+        description:
+          "Backing tracks and lyrics files are opened only through Android's file picker, and only the files you choose. The app reads them on your phone to play them and display lyrics. It does not copy them elsewhere.",
+      },
+      {
+        title: "Settings and calibration",
+        description:
+          "The app stores your effect presets, preferences, the lyrics file and timing offset chosen for each song, and speaker delay measurements on your phone.",
+      },
+    ],
+    permissions: [
+      {
+        title: "Microphone",
+        description:
+          "Used to send your voice to the speaker, to measure speaker delay when you run calibration, and to record when you tap Record.",
+      },
+      {
+        title: "Notifications and foreground service",
+        description:
+          "Used to show a notification while the microphone is live, with Mute and Stop buttons, so live audio keeps working when the app is in the background.",
+      },
+      {
+        title: "Audio settings and wake lock",
+        description:
+          "Used to route audio to your chosen output and keep live audio running without interruption while you use it.",
+      },
+      {
+        title: "No Bluetooth or internet permission",
+        description:
+          "The app plays through a speaker that is already connected to your phone, so it does not need Bluetooth permissions. It does not request internet access.",
+      },
+    ],
+    dataUsage: [
+      "Play your microphone audio through the speaker or headphones you choose, with the effects you select.",
+      "Play backing tracks and display synced lyrics for karaoke.",
+      "Save, trim, rename, play, and share recordings when you choose to.",
+      "Remember your settings, presets, per-song lyrics choices, and speaker delay measurements.",
+    ],
+    thirdPartyServices: [],
+    dataSharing: [
+      "The app does not send any data to Appnitive Technologies or to other services. It has no ads, analytics, or tracking SDKs.",
+      "Recordings are shared only when you choose to share them, and only with the app or person you pick.",
+      "If the app crashes, Android and Google Play may send anonymous crash and performance information to the developer through Google Play Console, depending on your device settings. Google handles that collection under its own privacy policy (https://policies.google.com/privacy), not the app.",
+      "We do not sell personal information.",
+    ],
+    dataRetention: [
+      "Recordings stay on your phone until you delete them in the app, clear the app's storage, or uninstall the app. Copies you shared or saved to the Music folder remain where you put them.",
+      "Settings and measurements stay on your phone until you clear the app's storage or uninstall the app.",
+      "If you use Android backup, your app settings may be included in your Google account backup. Recordings are not included in cloud backup. Device-to-device transfer can move recordings and settings to a new phone.",
+    ],
+    security: [
+      "All audio processing happens on your phone. Recordings and settings are kept in the app's private storage, protected by Android app isolation.",
+      "No method of electronic storage is completely secure, so absolute security cannot be guaranteed.",
+    ],
+    childrenPrivacy:
+      "Live Mic to Bluetooth Speaker is not directed to children under 13 and does not knowingly collect information from anyone. If you are a parent or guardian with questions, contact us using the email below.",
+    userRights: [
+      "Allow or revoke microphone and notification permissions in Android settings at any time.",
+      "Choose which songs and lyrics files the app can open.",
+      "Delete recordings in the app, or remove all app data by clearing the app's storage or uninstalling the app.",
+      "Manage Android backup and device-transfer settings in your device or Google account settings.",
+      "Contact us with questions or requests concerning this policy.",
+    ],
+    policyChanges:
+      "If this policy changes, the new version will be published on this page and in the app, with an updated date.",
+    contactEmail: siteConfig.privacyEmail,
+  },
 ] as const satisfies readonly PrivacyPolicyConfig[];
 
 export function isValidPrivacyPolicy(
