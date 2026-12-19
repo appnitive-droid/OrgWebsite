@@ -979,14 +979,14 @@ export const privacyPolicies = [
   },
   {
     slug: "wordfall",
-    appName: "WordFall",
+    appName: "WordDrop",
     summary:
-      "How WordFall handles optional Google sign-in, coin and skin backup, leaderboard names and scores, purchases, and on-device game progress.",
+      "How WordDrop handles optional Google sign-in, coin and skin backup, leaderboard names and scores, purchases, and on-device game progress.",
     developerName: siteConfig.companyName,
     effectiveDate: "December 19, 2026",
-    lastUpdated: "December 19, 2026",
+    lastUpdated: "December 20, 2026",
     introduction:
-      "This Privacy Policy explains how Appnitive Technologies handles information in the WordFall Android game (com.appnitive.worddrop). You can play without an account, and your game progress is stored on your device. Signing in with Google is optional. It backs up your coins and skins and lets you join the online leaderboard. The app has no advertising or analytics SDKs.",
+      "This Privacy Policy explains how Appnitive Technologies handles information in the WordDrop Android game (com.appnitive.worddrop). You can play without an account, and your game progress is stored on your device. Signing in with Google is optional. It backs up your coins and skins and lets you join the online leaderboard. The app has no advertising or analytics SDKs.",
     dataCollected: [
       {
         title: "Game progress and settings",
@@ -1066,7 +1066,7 @@ export const privacyPolicies = [
       "No method of electronic storage or transmission is completely secure, so absolute security cannot be guaranteed.",
     ],
     childrenPrivacy:
-      "WordFall is not directed to children under 13. If you are a parent or guardian and believe a child has provided information through the app, contact us using the email below so we can review the situation.",
+      "WordDrop is not directed to children under 13. If you are a parent or guardian and believe a child has provided information through the app, contact us using the email below so we can review the situation.",
     userRights: [
       "Play without signing in.",
       "Change your leaderboard nickname, sign out, or delete your account in the app.",
