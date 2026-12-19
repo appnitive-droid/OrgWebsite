@@ -977,6 +977,260 @@ export const privacyPolicies = [
       "If this policy changes, the new version will be published on this page and in the app, with an updated date.",
     contactEmail: siteConfig.privacyEmail,
   },
+  {
+    slug: "wordfall",
+    appName: "WordFall",
+    summary:
+      "How WordFall handles optional Google sign-in, coin and skin backup, leaderboard names and scores, purchases, and on-device game progress.",
+    developerName: siteConfig.companyName,
+    effectiveDate: "December 19, 2026",
+    lastUpdated: "December 19, 2026",
+    introduction:
+      "This Privacy Policy explains how Appnitive Technologies handles information in the WordFall Android game (com.appnitive.worddrop). You can play without an account, and your game progress is stored on your device. Signing in with Google is optional. It backs up your coins and skins and lets you join the online leaderboard. The app has no advertising or analytics SDKs.",
+    dataCollected: [
+      {
+        title: "Game progress and settings",
+        description:
+          "The app stores your game history, words played, statistics, best scores, coins, skins, and sound, music, haptics, and bonus-word settings on your device.",
+      },
+      {
+        title: "Google account details (optional)",
+        description:
+          "If you sign in with Google, Firebase Authentication receives and keeps your name, email address, profile picture link, and a user identifier. The app shows your name and email address in Settings.",
+      },
+      {
+        title: "Coin and skin backup",
+        description:
+          "While you are signed in, your coin balance, owned skins, selected skins, and the time of the last update are stored in Cloud Firestore under your account.",
+      },
+      {
+        title: "Leaderboard information",
+        description:
+          "If you are signed in and choose a nickname, your nickname, your best weekly and all-time scores, your user identifier, and update times are stored in Cloud Firestore. Scores are not published before you choose a nickname.",
+      },
+      {
+        title: "Purchases",
+        description:
+          "Coin packs are sold through Google Play Billing. The app receives purchase details, such as the product and purchase token, and uses them on your device to add your coins once. We do not receive your card or bank details.",
+      },
+    ],
+    permissions: [
+      {
+        title: "Internet and network status",
+        description:
+          "Used for Google sign-in, coin and skin backup, the leaderboard, and Google Play purchases.",
+      },
+      {
+        title: "Google Play Billing",
+        description: "Used to show and sell coin packs.",
+      },
+      {
+        title: "Vibration",
+        description: "Used for haptic feedback, which you can turn off in Settings.",
+      },
+    ],
+    dataUsage: [
+      "Run the game and save your progress, statistics, and settings.",
+      "Sign you in when you ask to, and keep your coins and skins across phones and reinstalls.",
+      "Show weekly and all-time leaderboard rankings.",
+      "Deliver the coin packs you buy.",
+      "Respond to support, privacy, and deletion requests.",
+    ],
+    thirdPartyServices: [
+      {
+        name: "Google Sign-In, Firebase Authentication, and Cloud Firestore",
+        purpose:
+          "Sign you in and store your account, coin and skin backup, leaderboard nickname, and scores. Google may also process technical information such as IP addresses to operate these services.",
+        privacyPolicyUrl: "https://firebase.google.com/support/privacy",
+      },
+      {
+        name: "Google Play Billing",
+        purpose: "Process coin pack purchases.",
+        privacyPolicyUrl: "https://policies.google.com/privacy",
+      },
+    ],
+    dataSharing: [
+      "Your leaderboard nickname and scores are visible to other signed-in players. Choose a nickname that does not contain personal information.",
+      "Your email address and Google account name are not shown on the leaderboard.",
+      "Google processes information for the services listed above.",
+      "We do not sell personal information. We may disclose information when required by law or to protect the rights, safety, or security of users and the service.",
+    ],
+    dataRetention: [
+      "Account, backup, and leaderboard records are kept until you delete your account or ask us to delete them. Signing out does not delete them.",
+      "To delete your account, online backup, and leaderboard scores, open Settings and choose Delete Account. You can also email us at the address below from your account email.",
+      "Deleting your account does not remove the coins, skins, and progress stored on your phone. Clear the app's storage or uninstall the app to remove them.",
+      "Android backup and device transfer may copy app data to your Google account or a new phone, depending on your device settings.",
+    ],
+    security: [
+      "Online data is sent over encrypted connections, and database access rules limit changes to your records to your own signed-in account.",
+      "No method of electronic storage or transmission is completely secure, so absolute security cannot be guaranteed.",
+    ],
+    childrenPrivacy:
+      "WordFall is not directed to children under 13. If you are a parent or guardian and believe a child has provided information through the app, contact us using the email below so we can review the situation.",
+    userRights: [
+      "Play without signing in.",
+      "Change your leaderboard nickname, sign out, or delete your account in the app.",
+      "Clear local data through Android settings and manage Android backup in your device or Google account settings.",
+      "Contact us to ask about, correct, or request deletion of your information.",
+    ],
+    policyChanges:
+      "We will post changes to this policy on this page and update the date above. We may also provide an in-app notice when a change materially affects how we handle your information.",
+    contactEmail: siteConfig.privacyEmail,
+  },
+  {
+    slug: "dynamic-notch",
+    appName: "Dynamic Notch",
+    summary:
+      "How Dynamic Notch handles notification and accessibility access, favourite contacts, weather location, sports scores, analytics, and crash reports.",
+    developerName: siteConfig.companyName,
+    effectiveDate: "December 19, 2026",
+    lastUpdated: "December 19, 2026",
+    introduction:
+      "This Privacy Policy explains how Appnitive Technologies handles information in the Dynamic Notch Android app (com.appnitive.dynamicnotch). The app draws an interactive pill around your front camera that shows notifications, calls, media, charging, and other live activities. Notification content and contacts are handled on your phone and are not sent to us. The app has no account and no advertisements. It does send anonymous usage analytics and crash reports, and its optional weather and sports features use online services.",
+    dataCollected: [
+      {
+        title: "Notification, call, and media information",
+        description:
+          "If you grant notification access, the app reads information needed to show calls, media playback, notifications, timers, and progress, such as the app, title, caller name, images, and action buttons. Message text is read only when message preview is on, or to find a verification code in a new message from your default SMS app. This content is processed on your phone, is not logged, and is not sent to us. A verification code is held in memory only while shown and is copied to the clipboard only when you tap Copy. A reply you type is passed to the app that posted the notification and is not stored.",
+      },
+      {
+        title: "Foreground app",
+        description:
+          "If you turn on the Accessibility service, it receives the package name of the app in front so your hide rules work. It cannot read screen content or what you type. The package name is not logged or stored.",
+      },
+      {
+        title: "Installed apps and your choices",
+        description:
+          "The app lists apps that appear in your launcher so you can choose shortcuts and which apps the pill shows or ignores. Your choices and other settings are stored on your phone.",
+      },
+      {
+        title: "Favourite contacts and pictures you choose",
+        description:
+          "If you add a favourite contact, the app copies that contact's name, number, and photo from the system contact picker into its private storage. It cannot read the rest of your contacts. Pictures you choose for your devices are also copied into private storage.",
+      },
+      {
+        title: "Device status",
+        description:
+          "The app reads information such as battery and charging state, connected headphones and their battery level, volume, and other system states so it can show them on the pill.",
+      },
+      {
+        title: "Weather location (optional)",
+        description:
+          "Weather is off until you set it up. You can search for a city or tap Use my location, which reads your approximate location while the app's own screen is open, never in the background. City searches, and the coordinates from Use my location, are passed to your device's geocoding service to find the place name. The app stores the place with its position rounded to about 10 km and sends only that rounded position to the weather provider.",
+      },
+      {
+        title: "Sports selections (optional)",
+        description:
+          "When you use sports, the app requests match lists and the matches you follow from the sports provider. The request includes the sport, date, and match, and the provider sees your IP address.",
+      },
+      {
+        title: "Analytics and crash reports",
+        description:
+          "Firebase Analytics records how features are used, such as setup steps, permission results, taps, gestures, and the type of activity shown, along with device and app information and an app-instance identifier. Firebase Crashlytics records crash and error reports with device information and an installation identifier. These never include notification text, caller names, contacts, or your app list. The advertising ID is not collected.",
+      },
+    ],
+    permissions: [
+      {
+        title: "Accessibility service",
+        description:
+          "Used to draw the pill over the status bar and to learn which app is in front. When you ask with a gesture or button, it can also open the notification shade, lock the screen, or take a screenshot. Data from this service is not collected or shared.",
+      },
+      {
+        title: "Notification access",
+        description:
+          "Used to show calls, media, notifications, verification codes, and live progress on the pill, and to run the notification actions you tap.",
+      },
+      {
+        title: "Display over other apps and foreground service",
+        description:
+          "Used to show the pill in limited mode when the Accessibility service is off.",
+      },
+      {
+        title: "Notifications",
+        description:
+          "Used to tell you when the pill stops working or a permission is turned off.",
+      },
+      {
+        title: "Bluetooth",
+        description:
+          "Used to show connected headphones and their battery level.",
+      },
+      {
+        title: "Approximate location",
+        description:
+          "Optional. Used only for Use my location in weather.",
+      },
+      {
+        title: "Do Not Disturb access and Modify system settings",
+        description:
+          "Optional. Used only for the Do Not Disturb, rotation, and brightness controls you add to the quick panel.",
+      },
+      {
+        title: "Internet, run at startup, and vibration",
+        description:
+          "Used for weather, sports, analytics, and crash reports, to check the pill after your phone restarts, and for optional charging vibration.",
+      },
+    ],
+    dataUsage: [
+      "Show live activities, controls, and shortcuts on the pill in the way you configure.",
+      "Show weather for your chosen place and scores for the matches you follow.",
+      "Understand which features are used, find crashes, and improve reliability.",
+      "Respond to support and privacy requests.",
+    ],
+    thirdPartyServices: [
+      {
+        name: "Firebase Analytics and Crashlytics (Google)",
+        purpose: "Measure feature use and report crashes and errors.",
+        privacyPolicyUrl: "https://firebase.google.com/support/privacy",
+      },
+      {
+        name: "MET Norway",
+        purpose:
+          "Provide weather forecasts. It receives the rounded position of your chosen place and your IP address.",
+        privacyPolicyUrl: "https://www.met.no/en/About-us/privacy",
+      },
+      {
+        name: "SportScore",
+        purpose:
+          "Provide match lists and scores. It receives your sports requests and IP address.",
+        privacyPolicyUrl: "https://sportscore.com",
+      },
+      {
+        name: "Android geocoding service (typically Google)",
+        purpose:
+          "Turn a city search or your approximate location into a place name.",
+        privacyPolicyUrl: "https://policies.google.com/privacy",
+      },
+    ],
+    dataSharing: [
+      "Notification content, verification codes, contacts, and your app choices are not sent to Appnitive Technologies or to the providers listed above.",
+      "The providers listed above receive only the information described for their features.",
+      "If you share or copy something, such as a diagnostics report or a verification code, the destination you choose receives it.",
+      "We do not sell personal information. We may disclose information when required by law or to protect the rights, safety, or security of users and the service.",
+    ],
+    dataRetention: [
+      "Settings, favourite contacts, and pictures stay on your phone until you remove them, use Delete my data, clear the app's storage, or uninstall the app.",
+      "Delete my data erases settings, weather data, favourite contacts, and pictures, resets the analytics identifier, and discards unsent crash reports. It does not erase reports and analytics already sent.",
+      "Android backup and device transfer may copy app data, including settings, favourite contacts, and pictures, depending on your device settings.",
+      "Analytics and crash data are retained by Firebase according to its retention settings and policies. Weather and sports providers may keep request logs under their own policies.",
+    ],
+    security: [
+      "Online requests use HTTPS. Local data is kept in the app's private storage, protected by Android app isolation.",
+      "No method of electronic storage or transmission is completely secure, so absolute security cannot be guaranteed.",
+    ],
+    childrenPrivacy:
+      "Dynamic Notch is not directed to children under 13. If you are a parent or guardian and believe a child has provided information through the app, contact us using the email below so we can review the situation.",
+    userRights: [
+      "Turn Accessibility, notification access, location, and other permissions on or off in Android settings at any time.",
+      "Keep weather and sports off, or leave message preview off.",
+      "Remove favourite contacts and pictures, or use Delete my data in the app.",
+      "Manage Android backup and device-transfer settings in your device or Google account settings.",
+      "Contact us with questions or requests concerning your information or this policy.",
+    ],
+    policyChanges:
+      "We will post changes to this policy on this page and update the date above, including before adding purchases or advertising. We may also provide an in-app notice when a change materially affects how we handle your information.",
+    contactEmail: siteConfig.privacyEmail,
+  },
 ] as const satisfies readonly PrivacyPolicyConfig[];
 
 export function isValidPrivacyPolicy(
