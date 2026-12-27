@@ -114,6 +114,12 @@ export function PrivacyPolicyPage({
                 </p>
                 <DetailCards items={policy.permissions} />
               </>
+            ) : policy.platform === "web" ? (
+              <p>
+                {policy.appName} runs in your browser and does not ask for
+                camera, microphone, or location access. It only reads the files
+                you choose.
+              </p>
             ) : (
               <p>
                 The current version does not request Android runtime permissions

@@ -15,6 +15,8 @@ export type ThirdPartyService = {
 export type PrivacyPolicyConfig = {
   readonly slug: string;
   readonly appName: string;
+  /** Leave out for Android apps. */
+  readonly platform?: "web";
   readonly summary: string;
   readonly developerName: string;
   readonly effectiveDate: string;
@@ -1229,6 +1231,153 @@ export const privacyPolicies = [
     ],
     policyChanges:
       "We will post changes to this policy on this page and update the date above, including before adding purchases or advertising. We may also provide an in-app notice when a change materially affects how we handle your information.",
+    contactEmail: siteConfig.privacyEmail,
+  },
+  {
+    slug: "sharpcaption",
+    appName: "SharpCaption",
+    platform: "web",
+    summary:
+      "How SharpCaption handles your videos, captions, speech model downloads, and the data it keeps in your browser.",
+    developerName: siteConfig.companyName,
+    effectiveDate: "December 28, 2026",
+    lastUpdated: "December 28, 2026",
+    introduction:
+      "This Privacy Policy explains how Appnitive Technologies handles information in SharpCaption (sharpcaption.pages.dev), a website that generates captions for your videos automatically. Your browser does the work: it listens to the speech, writes the captions, and makes the finished video. Your video is not uploaded. SharpCaption has no accounts, cookies, analytics, or advertising.",
+    dataCollected: [
+      {
+        title: "Videos, audio, and captions",
+        description:
+          "The video you choose, its sound, your captions, and your file names are processed in your browser. We never receive them. Your original video and captions are held in memory and are gone when you close the page.",
+      },
+      {
+        title: "Your last exported video",
+        description:
+          "It is kept in browser storage that only SharpCaption on your device can open. It is removed when you change the captions, export again, open another video, or leave the site. After you click Download, it is kept for up to three more minutes so the download can finish. If your browser closes before it can be removed, that happens the next time you open the site.",
+      },
+      {
+        title: "Logo and preferences",
+        description:
+          "If you add your name or logo, it is saved in your browser with its settings so you do not have to set it up again. Your choice to hide the tips is also saved there. Neither is sent to us.",
+      },
+      {
+        title: "Technical request information",
+        description:
+          "As with any website, the hosting provider and the speech model provider see your IP address, your browser type, and which files were requested. Nothing from your video is included.",
+      },
+    ],
+    permissions: [],
+    dataUsage: [
+      "Generate captions from the speech in the video you choose.",
+      "Let you edit and style the captions and export the finished video.",
+      "Remember your logo and tip preference in your browser.",
+      "Deliver the website and speech models, and keep them on your device so they do not need to be downloaded again.",
+      "Respond to support and privacy requests.",
+    ],
+    thirdPartyServices: [
+      {
+        name: "Cloudflare Pages",
+        purpose:
+          "Hosts the website. It receives your IP address, browser type, and the files requested, and may keep these in its logs for a time.",
+        privacyPolicyUrl: "https://www.cloudflare.com/privacypolicy/",
+      },
+      {
+        name: "Hugging Face",
+        purpose:
+          "Provides the speech models your browser downloads to make captions. It receives your IP address, browser type, and which model was requested. It does not receive anything from your video.",
+        privacyPolicyUrl: "https://huggingface.co/privacy",
+      },
+    ],
+    dataSharing: [
+      "Your videos, audio, captions, and file names are not sent to Appnitive Technologies or to anyone else.",
+      "The providers listed above receive only the technical request information needed to deliver their files.",
+      "A finished video leaves your device only if you share or upload it yourself after downloading it.",
+      "We do not sell personal information. We may disclose information when required by law or to protect the rights, safety, or security of users and the service.",
+    ],
+    dataRetention: [
+      "The website and speech models stay in your browser so they do not need to be downloaded again.",
+      "Your last exported video is kept only temporarily, as described above. Your logo and tip preference stay until you remove them or clear the site's data.",
+      "Clearing SharpCaption's site data in your browser settings removes the models, any stored export, your logo, and your tip preference.",
+      "Cloudflare and Hugging Face may keep request logs according to their own policies.",
+    ],
+    security: [
+      "The website is served over HTTPS and tells your browser to block connections to any host other than the site itself and the speech model download servers.",
+      "No method of electronic storage or transmission is completely secure, so absolute security cannot be guaranteed.",
+    ],
+    childrenPrivacy:
+      "SharpCaption is not directed to children under 13. If you are a parent or guardian and have a privacy concern about a child's use of the website, contact us using the email below so we can review the situation.",
+    userRights: [
+      "Use SharpCaption without creating an account or giving us personal details.",
+      "Choose which videos and logo to open.",
+      "Remove everything SharpCaption keeps by clearing its site data in your browser settings.",
+      "Contact us with questions or requests concerning this policy.",
+    ],
+    policyChanges:
+      "We will post changes to this policy on this page and update the date above.",
+    contactEmail: siteConfig.privacyEmail,
+  },
+  {
+    slug: "downhill-rush",
+    appName: "Downhill Rush",
+    summary:
+      "How Downhill Rush handles game progress, coins, upgrades, settings, and vibration on your device.",
+    developerName: siteConfig.companyName,
+    effectiveDate: "December 28, 2026",
+    lastUpdated: "December 28, 2026",
+    introduction:
+      "This Privacy Policy explains how Appnitive Technologies handles information in the Downhill Rush Android game (com.endlessdownhill.game), a downhill mountain bike racing game. The game is played offline. It has no accounts, advertising, analytics, or in-app purchases with real money, and it does not send your information to us or anyone else.",
+    dataCollected: [
+      {
+        title: "Game progress",
+        description:
+          "The game stores your race results, stars, points, records, and the mountain you last raced on your device.",
+      },
+      {
+        title: "Coins, upgrades, and looks",
+        description:
+          "Coins earned by racing, and the bikes, upgrades, and looks you unlock with them, are stored on your device.",
+      },
+      {
+        title: "Settings",
+        description:
+          "Sound, graphics, pedalling, steering, and button size choices are stored on your device.",
+      },
+    ],
+    permissions: [
+      {
+        title: "Vibration",
+        description: "Used for vibration feedback during the game.",
+      },
+    ],
+    dataUsage: [
+      "Run the game and save your progress between sessions.",
+      "Keep track of your coins, unlocks, and stars.",
+      "Apply your settings.",
+      "Respond to support and privacy requests.",
+    ],
+    thirdPartyServices: [],
+    dataSharing: [
+      "Game progress and settings stay on your device. They are not sent to Appnitive Technologies or shared with other services.",
+      "If you install the game from Google Play, Google may collect information such as installs and crash reports under its own privacy policy, depending on your device settings.",
+      "We do not sell personal information.",
+    ],
+    dataRetention: [
+      "Progress and settings stay on your device until you clear the game's storage or uninstall it.",
+      "We hold no copy of your game data, so removing it from your device deletes it. A device-to-device transfer may copy it to a new phone, depending on your device settings.",
+    ],
+    security: [
+      "Game data is kept in the game's private storage, protected by Android app isolation.",
+      "No method of electronic storage is completely secure, so absolute security cannot be guaranteed.",
+    ],
+    childrenPrivacy:
+      "Downhill Rush is not directed to children under 13 and does not ask for personal information. If you are a parent or guardian with a privacy concern, contact us using the email below so we can review the situation.",
+    userRights: [
+      "Play without creating an account or giving us personal details.",
+      "Delete all game data by clearing the game's storage in Android settings or uninstalling the game.",
+      "Contact us with questions or requests concerning this policy.",
+    ],
+    policyChanges:
+      "We will post changes to this policy on this page and update the date above, including before adding online play, purchases, advertising, or analytics.",
     contactEmail: siteConfig.privacyEmail,
   },
 ] as const satisfies readonly PrivacyPolicyConfig[];
