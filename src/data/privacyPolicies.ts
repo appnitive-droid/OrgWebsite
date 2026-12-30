@@ -1380,6 +1380,103 @@ export const privacyPolicies = [
       "We will post changes to this policy on this page and update the date above, including before adding online play, purchases, advertising, or analytics.",
     contactEmail: siteConfig.privacyEmail,
   },
+  {
+    slug: "battery-charging-animations",
+    appName: "Battery Charging Animations",
+    summary:
+      "How Battery Charging Animations handles battery status, photos you pick, your designs and settings, and the Android access it asks for.",
+    developerName: siteConfig.companyName,
+    effectiveDate: "December 30, 2026",
+    lastUpdated: "December 30, 2026",
+    introduction:
+      "This Privacy Policy explains how Appnitive Technologies handles information in the Battery Charging Animations Android app (com.appnitive.charginganimation). The app shows a full-screen animation when you connect a charger. It works on your device. It has no accounts, advertising, analytics, or internet permission, and it does not send your information to us.",
+    dataCollected: [
+      {
+        title: "Battery and charging status",
+        description:
+          "The app reads information such as battery level, charging state and type, temperature, voltage, and current to show the charging screen. It remembers a small calibration value so power readings are correct on your phone.",
+      },
+      {
+        title: "Photos you pick (optional)",
+        description:
+          "If you add a photo to a design, you choose it in Android's photo picker and the app copies that photo into its private storage. The app cannot see the rest of your photos.",
+      },
+      {
+        title: "What your phone is doing",
+        description:
+          "To avoid covering something important, the app checks the time, whether the screen is locked or turned sideways, whether a call, alarm, game sound, or camera is active, and whether Android Auto or car mode is on. It does not record calls or audio and does not use your camera.",
+      },
+      {
+        title: "Designs, settings, and plug-in history",
+        description:
+          "The app stores your designs and settings on your device. It also keeps a list of up to 200 recent plug-ins (time, whether the phone was locked, and how quickly the charging screen appeared) and the reason the latest one did not play, to check that the screen is working.",
+      },
+    ],
+    permissions: [
+      {
+        title: "Display over other apps",
+        description:
+          "Used to open the charging screen while you are using another app.",
+      },
+      {
+        title: "Foreground service and notifications",
+        description:
+          "Used to wait for the charger while the charging screen is turned on, with an ongoing notification. Turning the feature off stops the service.",
+      },
+      {
+        title: "Run at startup",
+        description:
+          "Keeps the charging screen working after your phone restarts or the app is updated.",
+      },
+      {
+        title: "Unrestricted battery use and autostart (optional)",
+        description:
+          "The app may ask you to change these settings on your phone so plug-ins are not missed. You can leave them unchanged.",
+      },
+    ],
+    dataUsage: [
+      "Show the charging screen with your chosen design and battery details.",
+      "Decide when the charging screen should stay closed, such as during a call or quiet hours.",
+      "Save your designs, photos, and settings.",
+      "Offer app updates through Google Play.",
+      "Respond to support and privacy requests.",
+    ],
+    thirdPartyServices: [
+      {
+        name: "Google Play in-app updates",
+        purpose:
+          "Checks for a newer version of the app and downloads it when you accept. This is handled by the Google Play app on your device, and Google may process technical information under its own privacy policy.",
+        privacyPolicyUrl: "https://policies.google.com/privacy",
+      },
+    ],
+    dataSharing: [
+      "Your photos, designs, settings, and plug-in history stay on your device. They are not sent to Appnitive Technologies or shared with other services.",
+      "If you install the app from Google Play, Google may collect information such as installs and crash reports under its own privacy policy, depending on your device settings.",
+      "We do not sell personal information.",
+    ],
+    dataRetention: [
+      "Designs and settings stay on your device until you change or remove them, clear the app's storage, or uninstall the app.",
+      "The app's copy of a photo that no design uses is deleted later, when you open the app. Your original photo is not changed or deleted.",
+      "Only the most recent 200 plug-ins are kept.",
+      "Android cloud backup is turned off for this app. A device-to-device transfer may copy app data to a new phone, depending on your device.",
+    ],
+    security: [
+      "App data is kept in private storage, protected by Android app isolation. Settings, designs, and plug-in history are readable by the app before the first unlock after a restart, so the charging screen can work. Your photos stay locked until then.",
+      "No method of electronic storage is completely secure, so absolute security cannot be guaranteed.",
+    ],
+    childrenPrivacy:
+      "Battery Charging Animations is not directed to children under 13 and does not ask for personal information. If you are a parent or guardian with a privacy concern, contact us using the email below so we can review the situation.",
+    userRights: [
+      "Turn the charging screen off in the app at any time.",
+      "Grant or revoke display over other apps and notification access in Android settings.",
+      "Choose whether to add a photo, and remove photos or saved designs in the app.",
+      "Delete all app data by clearing the app's storage in Android settings or uninstalling the app.",
+      "Contact us with questions or requests concerning this policy.",
+    ],
+    policyChanges:
+      "We will post changes to this policy on this page and update the date above, including before adding purchases, advertising, or analytics.",
+    contactEmail: siteConfig.privacyEmail,
+  },
 ] as const satisfies readonly PrivacyPolicyConfig[];
 
 export function isValidPrivacyPolicy(
